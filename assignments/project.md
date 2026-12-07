@@ -113,7 +113,8 @@ The design submission must include
   4. Commented module type declarations (`.mli` files) which will be your initial specification.
       - You can change this later and don't need every single detail filled out, but it should include as many details as you can think of, and you should try to cover the entire project.
       - Include an initial pass at key types and functions needed and a brief comment.
-  5. An implementation plan: a list of the order in which you will implement features and by what date you hope to have them completed.
+      - Your .mli files should compile, just put in an `.ml` file with dummy functions (`unimplemented` bodies, as in the homework assignments).
+  5. An implementation plan: a list of the order in which you will implement features and by what date you hope to have them completed.  Put any stretch goals at the end of the plan.
   6. You may also include any other information that will make it easier to understand your project.
 
 *Grading rubric*
