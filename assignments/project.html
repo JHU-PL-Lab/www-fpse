@@ -275,9 +275,10 @@ Released for free under the Creative Commons Attribution 3.0 license (templated.
     <ul>
       <li>You can change this later and don’t need every single detail filled out, but it should include as many details as you can think of, and you should try to cover the entire project.</li>
       <li>Include an initial pass at key types and functions needed and a brief comment.</li>
+      <li>Your .mli files should compile, just put in an <code>.ml</code> file with dummy functions (<code>unimplemented</code> bodies, as in the homework assignments).</li>
     </ul>
   </li>
-  <li>An implementation plan: a list of the order in which you will implement features and by what date you hope to have them completed.</li>
+  <li>An implementation plan: a list of the order in which you will implement features and by what date you hope to have them completed.  Put any stretch goals at the end of the plan.</li>
   <li>You may also include any other information that will make it easier to understand your project.</li>
 </ol>
 
@@ -302,7 +303,7 @@ Released for free under the Creative Commons Attribution 3.0 license (templated.
   <li>Your code should be tested.</li>
   <li>Run a coverage tool to demonstrate test coverage.</li>
   <li>Your project must be buildable with <code>dune build</code> at the top level and testable with <code>dune test</code>. Comment out any code that doesn’t build before your submission.</li>
-  <li>You should have a <code>Readme.md</code> that explains your progress so far: what is working, what is not, etc.</li>
+  <li>You should have a <code>Readme.md</code> that explains your progress so far: what is working, what is not, etc. Also document your AI usage here.</li>
 </ol>
 
 <p>The code checkpoint is an important opportunity to get feedback from your advisor and correct issues before your final submission. Having a significant amount of code done for this checkpoint has always proven extremely helpful for groups in years past.</p>
@@ -318,7 +319,7 @@ Released for free under the Creative Commons Attribution 3.0 license (templated.
   <li>3% evidence of a library: there is an abstraction of features into a library, and it’s clear what the library will be by the final submission.</li>
   <li>3% has enough algorithmic complexity: at this rate, the complexity of the project is high and will seem to meet the standard for the final submission.</li>
   <li>24% module design and structure: module design is well-structured, is thought through, considers advisor’s comments from the proposal, and won’t need significant change heading forward.</li>
-  <li>25% code quality: the code that implements the module design is high quality with good types, functional data structures, lots of modules, etc.</li>
+  <li>25% code quality: the code that implements the module design is high quality with good types, functional data structures, lots of modules.  Also regular commits of that code to git.</li>
   <li>15% tests: there are tests covering a significant portion of the functionality that is implemented so far.</li>
 </ul>
 
@@ -343,7 +344,7 @@ Released for free under the Creative Commons Attribution 3.0 license (templated.
 <ol>
   <li>Everything in your repository, of course!</li>
   <li>A <code>dune</code> file that successfully builds your project with <code>dune build</code> and tests it with <code>dune test</code>.</li>
-  <li>A top-level <code>Readme.md</code> that describes the project and tells users how to build and run it. The <code>Readme</code> also explains how to handle any other system-level installs that are needed outside of the official course list.</li>
+  <li>A top-level <code>Readme.md</code> that describes the project and tells users how to build and run it. The <code>Readme</code> also explains how to handle any other system-level installs that are needed outside of the official course list.  Please describe your AI usage in the Readme as well.</li>
   <li>A <code>.opam</code> file in your project root: in order to be clear on what <code>opam</code> packages your project depends on, you are required to include information to build a <code>.opam</code> file. This is described below in more detail.</li>
 </ol>
 
@@ -360,10 +361,10 @@ Released for free under the Creative Commons Attribution 3.0 license (templated.
 <ul>
   <li>5% quality of demo presentation: project is described well, and the presentation is clear.</li>
   <li>20% demonstration of functionality: during the demo, there is lack of errors/glitches, the UI is quality, the edge cases we ask you to try work well, etc.</li>
-  <li>25% code quality: good FP practice, following style guidelines, proper dune and opam files, good module design, etc.</li>
-  <li>15% tests: good coverage of code, runs with <code>dune test</code>.</li>
+  <li>25% code quality and understanding: good FP practice, following style guidelines, proper dune and opam files, good module design, explaining code well, etc.</li>
+  <li>15% tests: good coverage of code, runs with <code>dune test</code>, quickcheck tests if time.</li>
   <li>20% accomplishment: library usage, conceptual challenge, degree of completion, use of regular git commits, general remarks.</li>
-  <li>8% library: the project is written with abstraction and a general library.</li>
+  <li>6% library: the project is written with abstraction and a general library.</li>
   <li>7% algorithmic complexity: there are significantly challenging underlying algorithms in the project.</li>
 </ul>
 

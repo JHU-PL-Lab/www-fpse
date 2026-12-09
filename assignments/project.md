@@ -135,7 +135,7 @@ On the last day of class you will submit your current codebase as a code checkpo
 2. Your code should be tested.
 3. Run a coverage tool to demonstrate test coverage.
 4. Your project must be buildable with `dune build` at the top level and testable with `dune test`. Comment out any code that doesn't build before your submission.
-5. You should have a `Readme.md` that explains your progress so far: what is working, what is not, etc.
+5. You should have a `Readme.md` that explains your progress so far: what is working, what is not, etc. Also document your AI usage here.
 
 The code checkpoint is an important opportunity to get feedback from your advisor and correct issues before your final submission. Having a significant amount of code done for this checkpoint has always proven extremely helpful for groups in years past.
 
@@ -149,7 +149,7 @@ You should have a well-structured GitHub repository for all of your code that co
 * 3% evidence of a library: there is an abstraction of features into a library, and it's clear what the library will be by the final submission.
 * 3% has enough algorithmic complexity: at this rate, the complexity of the project is high and will seem to meet the standard for the final submission.
 * 24% module design and structure: module design is well-structured, is thought through, considers advisor's comments from the proposal, and won't need significant change heading forward.
-* 25% code quality: the code that implements the module design is high quality with good types, functional data structures, lots of modules, etc.
+* 25% code quality: the code that implements the module design is high quality with good types, functional data structures, lots of modules.  Also regular commits of that code to git.
 * 15% tests: there are tests covering a significant portion of the functionality that is implemented so far.
 
 <a name="demo"></a>
@@ -167,7 +167,7 @@ For the demo you should prepare a 5-10 minute presentation on your project.
 The final submission should include
   1. Everything in your repository, of course!
   2. A `dune` file that successfully builds your project with `dune build` and tests it with `dune test`.
-  3. A top-level `Readme.md` that describes the project and tells users how to build and run it. The `Readme` also explains how to handle any other system-level installs that are needed outside of the official course list.
+  3. A top-level `Readme.md` that describes the project and tells users how to build and run it. The `Readme` also explains how to handle any other system-level installs that are needed outside of the official course list.  Please describe your AI usage in the Readme as well.
   4. A `.opam` file in your project root: in order to be clear on what `opam` packages your project depends on, you are required to include information to build a `.opam` file. This is described below in more detail.
 
 We should be able to run and reproduce everything from the demo just using what is submitted to Gradescope.
@@ -180,10 +180,10 @@ A few comments on testing:
 
 * 5% quality of demo presentation: project is described well, and the presentation is clear.
 * 20% demonstration of functionality: during the demo, there is lack of errors/glitches, the UI is quality, the edge cases we ask you to try work well, etc.
-* 25% code quality: good FP practice, following style guidelines, proper dune and opam files, good module design, etc.
-* 15% tests: good coverage of code, runs with `dune test`.
+* 25% code quality and understanding: good FP practice, following style guidelines, proper dune and opam files, good module design, explaining code well, etc.
+* 15% tests: good coverage of code, runs with `dune test`, quickcheck tests if time.
 * 20% accomplishment: library usage, conceptual challenge, degree of completion, use of regular git commits, general remarks.
-* 8% library: the project is written with abstraction and a general library.
+* 6% library: the project is written with abstraction and a general library.
 * 7% algorithmic complexity: there are significantly challenging underlying algorithms in the project.
 
 You will also be required to demonstrate that you have a thorough understanding of your project in all dimensions from architecture to code, and will lose points in any of the above categories where that is not demonstrated.
